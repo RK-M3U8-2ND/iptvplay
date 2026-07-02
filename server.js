@@ -31,7 +31,7 @@ for (const dir of directories) {
 // Enable CORS for Vercel (or any frontend)
 app.use(cors({
   origin: process.env.NODE_ENV === 'production'
-    ? 'https://your-vercel-app.vercel.app'   // ← replace with your Vercel URL
+    ? 'iptvplay0.netlify.app'   // ← replace with your Vercel URL
     : '*',
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
