@@ -7,21 +7,21 @@ export const wallets = {
   },
   USDT_TRC20: {
     methodName: 'USDT (TRC20)',
-    address: 'TXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace with actual address
+    address: '0x7ea494d26Abcc1E9680c7431A28e05CC7Ea691E7', // replace with actual address
     network: 'TRC20',
-    qrUrl: '/qr/usdt.png',
+    qrUrl: 'bc1qctfmprqyy8us5aft7ncveuqeg59m9pzlzzr0ww',
   },
   BTC: {
     methodName: 'Bitcoin (BTC)',
-    address: '1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace
+    address: 'bc1qctfmprqyy8us5aft7ncveuqeg59m9pzlzzr0ww', // replace
     network: 'Bitcoin',
-    qrUrl: '/qr/btc.png',
+    qrUrl: 'https://i.ibb.co/60VLFs6t/Screenshot-20260614-024843-Trust-Wallet.jpg',
   },
   EPAY: {
-    methodName: 'Epay / Credit Card',
-    address: 'epay@merchant', // replace
+    methodName: 'Epay',
+    address: 'ben', // replace
     network: 'Epay',
-    qrUrl: '/qr/epay.png',
+    qrUrl: 'https://i.ibb.co/Qj1GmCnd/images.jpg',
   },
 };
 
